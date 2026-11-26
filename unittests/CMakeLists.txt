@@ -8,5 +8,6 @@ if(CHECK_FOUND)
     hmac.c
     rdp.c
     promisc.c
+    loopback.c
   )
 endif()
